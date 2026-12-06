@@ -1,0 +1,1 @@
+Music Lines is a music and lyrics website that features an organized layout for exploring different songs. It allows users to browse and search for songs by title or artist, view song lyrics, and listen to audio through interactive pop-up windows.
